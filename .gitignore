@@ -1,0 +1,27 @@
+# Environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Raw / processed vendor data (never commit raw LOBSTER data)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated synthetic fixtures & local run artifacts
+tests/fixtures/synth_*.csv
+runs/
+*.joblib
+*.pt
+predictions_*.csv
+.env
+
+# Local planning notes
+Project_1_Order_Book_ML_SRS.md
